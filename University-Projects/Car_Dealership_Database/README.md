@@ -40,3 +40,8 @@ Car-Dealership-Database/
 - Working with different SQL clauses and operations.
 - Creating stored procedures.
 - Applying transactions to database operations.
+
+
+## Language
+
+The documentation and project descriptions are intended to be in English. However, some comments, instructions, or query descriptions may remain in Spanish, as Spanish is my native language. I will gradually work on making the project more consistent in English.
