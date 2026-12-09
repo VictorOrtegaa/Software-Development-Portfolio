@@ -2,17 +2,17 @@
 
 ## Description
 
-A relational database developed using Microsoft SQL Server to manage the information of a car dealership. The project focuses on database design, data organization, and the use of SQL to perform different operations and queries.
+A relational database developed using Microsoft SQL Server to manage information related to a car dealership. The project includes database design, data management, and SQL queries with different levels of complexity.
 
 ## Features
 
-- Relational database structure.
-- Tables with primary and foreign keys.
+- Relational database design.
+- Tables and relationships using primary and foreign keys.
 - Data insertion and management.
-- Basic SQL queries for retrieving information.
-- Advanced queries using grouping and filtering.
-- Transactions to manage database operations.
-- Stored procedures for specific operations.
+- Basic queries using SELECT, JOIN, and WHERE.
+- Advanced queries using multiple tables and aggregate functions.
+- Stored procedures.
+- Data modification and transaction management using COMMIT and ROLLBACK.
 
 ## Technologies
 
@@ -34,8 +34,9 @@ Car-Dealership-Database/
 
 ## Learning Outcomes
 
-- Understanding relational database design.
-- Working with relationships between tables.
-- Writing SQL queries to retrieve and manipulate data.
-- Applying transactions and stored procedures.
-- Practicing database management using SQL Server.
+- Designing and managing relational databases.
+- Understanding relationships between tables.
+- Retrieving information using SQL queries.
+- Working with different SQL clauses and operations.
+- Creating stored procedures.
+- Applying transactions to database operations.
