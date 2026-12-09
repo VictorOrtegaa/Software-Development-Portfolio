@@ -20,4 +20,9 @@ A relational database project developed using Microsoft SQL Server to manage inf
 
 ---
 
+## Language
+
+I aim to keep the documentation, comments, and project descriptions in this repository in English. However, since Spanish is my native language, some comments, descriptions, or other content may occasionally remain in Spanish. I will continue working on making the repository as consistent as possible in English.
+
+
 *More university projects will be added as I progress through my degree.*
